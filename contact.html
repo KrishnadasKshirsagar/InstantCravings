@@ -1,26 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact-InstantCravings</title>
 </head>
+
 <body>
-    <h2>Contact us</h2>
-    <p>
-        <a href="./index.html">Home</a>
-        
-        <a href="./about.html" target="_self">About</a>
-        
-        <a href="./Menu.html">Menu</a>
-        
-        <a href="./contact.html">Contact us</a>
-    </p>
+    
+    <!-- Restaurant name and navigation-->
+
+    <header>
+        <img src="Assets/images/Logo.png" alt="InstantCravings logo" width="150">
+        <h1><mark>InstantCravings</mark></h1>
+        <h2>Contact Us</h2>
+        <nav>
+            <a href="./index.html">Home</a>
+
+            <a href="./about.html" target="_self">About</a>
+
+            <a href="./Menu.html">Menu</a>
+
+            <a href="./contact.html">Contact us</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Website Link -->
 
     <h3>visit our website</h3>
     <p>
         <a href="https://www.google.com">visit google</a>
     </p>
-    
+
+    <!-- Customer registration form -->
+    <hr>
+    <h2>Customer registration and Order Form</h2>
+    <form action="./index.html">
+        <h3>Customer Information</h3>
+        <label for="fullname">Full Name:</label>
+        <br>
+        <input type="text" id="fullname" name="fullname" required placeholder="Enter Name">
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <br>
+        <input type="email" id="email" name="email" placeholder="abc@gmail.com">
+        <br><br>
+
+        <label for="password">Password:</label>
+        <br>
+        <input type="password" id="password" name="password" required placeholder="Enter Password">
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <br>
+        <input type="tel" id="phone" name="phone" required placeholder="Enter Number">
+        <br><br>
+
+        <h3>Order Information</h3>
+        <label for="quantity">Quantity:</label>
+        <br>
+        <input type="number" id="quantity" name="quantity" placeholder="Enter Quantity">
+        <br><br>
+
+        <label for="deliveryDate">Delivery Date:</label>
+        <br>
+        <input type="date" id="deliveryDate" name="deliveryDate">
+        <br><br>
+
+        <label for="food">Select Food Item:</label>
+        <br>
+        <select id="food" name="food">
+            <option disabled selected>Select</option>
+            <option>Veg Pizza</option>
+            <option>Non-veg chicken Pizza</option>
+            <option>Farmhouse Pizza</option>
+            <option>Cheese Burger</option>
+            <option>Non-veg Burger</option>
+            <option>Veg Sandwich</option>
+            <option>Non-veg Sandwich</option>
+            <option>White Sauce Pasta</option>
+            <option>Chocolate Brownie</option>
+        </select>
+        <br><br>
+
+        <h3>Payment Method</h3>
+        <label for="cash">Cash</label>
+        <input type="radio" id="cash" name="cash">
+
+        <label for="card">Card</label>
+        <input type="radio" id="card" name="card">
+
+        <label for="upi">By UPI scanner</label>
+        <input type="radio" id="upi" name="upi">
+        <br><br>
+
+        <h3>Add Extras</h3>
+       
+        <input type="checkbox" id="cheese" name="cheese">
+        <label for="cheese">Cheese</label>
+        <br>
+
+        <input type="checkbox" id="drink" name="drink">
+        <label for="drink">Cold Drink Coke</label>
+        <br>
+
+        <input type="checkbox" id="dessert" name="dessert">
+        <label for="dessert">Chocolate Dessert</label>
+        <br>
+
+        <input type="checkbox" id="sauces" name="sauces">
+        <label for="sauces">Sauces</label>
+        <br>
+
+        <input type="checkbox" id="frenchfires" name="frenchfires">
+        <label for="frenchfires">French Fires</label>
+        <br>
+
+        <h3>Delivery Instructions</h3>
+        <label for="address">Delivery Address</label>
+        <br>
+        <textarea id="address" name="address"  rows="5" cols="60">
+        </textarea>
+        <br><br>
+
+        <button type="submit">Place order</button>
+        <button type="reset">Clear form</button>
+
+    </form>
+
 </body>
+
 </html>
