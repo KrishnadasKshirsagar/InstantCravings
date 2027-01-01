@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu-InstantCravings</title>
 </head>
+
 <body>
-    
+
     <!-- Restaurant name and navigation-->
 
     <header>
-        <img src="Assets/images/Logo.png" alt="InstantCravings logo" width="150">
-        <h1><mark>InstantCravings</mark></h1>
+        <img src="Assets/icons/Logo.png" alt="InstantCravings logo" width="200">
         <h2>Menu</h2>
         <nav>
             <a href="./index.html">Home</a>
@@ -25,161 +26,188 @@
 
     </header>
 
-    
-    
-    <!-- Images of Popular Dishes -->
-    <h2>Our Popular Dishes</h2>
-    <img
-    src="Assets/images/Pizza.png"
-    alt="Pizza image"
-    width="250"
-    height="180">
-    <h3>Cheesy Veg Pizza</h3>
-    <p>
-    Loaded with fresh vegetables and topped with delicious 
-    mozzarella cheese.
-    </p>
+    <!--Menu hero section-->
+    <section id="menu-hero">
+        <h1>Explore Our Delicious Menu</h1>
 
-    <img
-    src="Assets/images/Burger.png"
-    alt="Burger image"
-    width="250"
-    height="180">
-    <h3>Classic Cheese Burger</h3>
-    <p>
-    A juicy grilled burger served with fresh vegetables 
-    and cheese. 
-    </p>
-    
-    <img
-    src="Assets/images/Pasta.png"
-    alt="Pasta image"
-    width="250"
-    height="180">
-    <h3>Creamy White Sauce Pasta</h3>
-    <p>
-    Rich and creamy pasta prepared with fresh herbs and 
-    vegetables.
-    </p>
+        <p>Discover freshly prepared pizzas, burgers, pasta,
+            biryani, desserts and many more delicious dishes
+            made with premium ingredients.
+        </p>
+    </section>
 
-    <img
-    src="Assets/images/Sandwich.png"
-    alt="Sandwich image"
-    width="250"
-    height="180">
-    <h3>Delicious Veg Sandwich</h3>
-    <p>
-     Fresh and crispy sandwich prepared with delicious vegetables, 
-     cheese, and flavorful sauces.
-    </p>
+    <!-- Browse categories -->
 
-    <img
-    src="Assets/images/FrenchFires.png"
-    alt="FrenchFires image"
-    width="250"
-    height="180">
-    <h3>Crispy French Fries</h3>
-    <p>
-    Golden and crispy French fries seasoned with special spices 
-    for a delicious and crunchy taste.
-    </p>
+    <section id="categories">
+        <h2>Browse Categories</h2>
 
-    <!-- Restaurant Menu Table -->
-    <hr>
-    <h2>Restaurant Menu</h2>
-    <table border="2" cellpadding="10" cellspacing="0">
-        <caption>InstantCravings Menu</caption>
-        <tr>
-            <th>Category</th>
-            <th>Food Item</th>
-            <th>Price</th>
-            <th>Availability</th>
-        </tr>
+        <div>
+            <article>
+                <img src="assets/images/Pizza.png" alt="Pizza" width="120" height="120">
+                <h3>Pizza's</h3>
+            </article>
 
-        <!-- Pizza menu -->
-        <tr>
-            <td rowspan="3">Pizza</td>
-            <td>Non-Veg Pizza</td>
-            <td>560</td>
-            <td>Avaliable</td>
-        </tr>
-        <tr>
-            <td>Farmhouse Pizza</td>
-            <td>359</td>
-            <td>Avaliable</td>
-        </tr>
-        <tr>
-            <td>Panner Pizza</td>
-            <td>290</td>
-            <td>Avaliable</td>
-        </tr>
+            <article>
+                <img src="assets/images/Burger.png" alt="Burger" width="120" height="120">
+                <h3>Burger's</h3>
+            </article>
 
-        <!-- Burger menu -->
-        <tr>
-            <td rowspan="2">Burger</td>
-            <td>Chicken zinger Burger</td>
-            <td>300</td>
-            <td>Avaliable</td>
-        </tr>
-        <tr>
-            <td>Chicken mexican Burger</td>
-            <td>400</td>
-            <td>Avaliable</td>
-        </tr>
-        
-        <!-- Sandwich menu -->
-        <tr>
-            <td rowspan="2">Sandwich</td>
-            <td>Chicken Grilled Sandwich</td>
-            <td>200</td>
-            <td>Avaliable</td>
-        </tr>
-        <tr>
-            <td>Veg Cheese Sandwich</td>
-            <td>240</td>
-            <td>Avaliable</td>
-        </tr>
-        <!-- Dessert menu -->
-        <tr>
-            <td>Dessert</td>
-            <td>Chocolate Brownie</td>
-            <td>150</td>
-            <td>Avaliable</td>
-        </tr>
-        <!-- Offer -->
-        <tr align="center">
-            <td colspan="4">
-                Weekend Offer:
-                Flat 20% OFF on Combo Meals
-            </td>
-        </tr>
-    </table>
-    
-    <!-- Food categories  using unoreded list -->
-    <h2>Food categories</h2>
-    <ul type="square">
-        <li>Pizza</li>
-        <li>Burgers</li>
-        <li>Pasta</li>
-        <li>Sandwichs</li>
-        <li>BeVerages</li>
-    </ul>
+            <article>
+                <img src="assets/images/Pasta.png" alt="Pasta" width="120" height="120">
+                <h3>Pasta's</h3>
+            </article>
 
-    <!-- Place order in ordered list -->
-    <h2>How to place an Order</h2>
-    <ol type="1">
-        <li>Select your Favourite food</li>
-        <li>Add the Item to your Cart</li>
-        <li>Confirm your order</li>
-        <li>Enjoy your meal</li>
-    </ol>
+            <article>
+                <img src="assets/images/Sandwich.png" alt="Sandwich" width="120" height="120">
+                <h3>Sandwiches</h3>
+            </article>
 
-    <!-- Using Inline element Spam -->
-    <h2>Retaurant Information</h2>
-    <span>Delivery Avaliable</span>
-    <span> | </span>
-    <span>Open Every Day</span>
-    <span> | </span>
-    <span>Fresh Ingredients</span>
+            <article>
+                <img src="assets/images/FrenchFires.png" alt="FrenchFires" width="120" height="120">
+                <h3>FrenchFires</h3>
+            </article>
+        </div>
+    </section>
+
+    <section id="menu-items">
+        <h2>Our Menu</h2>
+        <div>
+            <article>
+                <img src="Assets/images/margherita-pizza.jpg" alt="Pizza" width="220">
+                <h3>Margherita pizza</h3>
+                <p>⭐⭐⭐⭐⭐<small>(120)</small></p>
+                <p><strong>₹ 249</strong></p>
+                <button>Add to Cart</button>
+            </article>
+
+            <article>
+                <img src="Assets/images/cheeseburger.jpg" alt="Burger" width="220">
+                <h3>chesse Burger</h3>
+                <p>⭐⭐⭐⭐⭐<small>(178)</small></p>
+                <p><strong>₹ 199</strong></p>
+                <button>Add to Cart</button>
+            </article>
+
+            <article>
+                <img src="Assets/images/pastaAlfredo.jpg" alt="Pasta" width="220">
+                <h3>Creamy Alfredo Pasta</h3>
+                <p>⭐⭐⭐⭐⭐<small>(145)</small></p>
+                <p><strong>₹ 349</strong></p>
+                <button>Add to Cart</button>
+            </article>
+
+            <article>
+                <img src="Assets/images/panini-sandwich.jpg" alt="Sandwich" width="220">
+                <h3>Grilled Chicken Sandwich</h3>
+                <p>⭐⭐⭐⭐⭐<small>(156)</small></p>
+                <p><strong>₹ 149</strong></p>
+                <button>Add to Cart</button>
+            </article>
+
+            <article>
+                <img src="Assets/images/fried-potatoes.jpg" alt="frenchfires" width="220">
+                <h3>FrenchFires</h3>
+                <p>⭐⭐⭐⭐⭐<small>(176)</small></p>
+                <p><strong>₹ 99</strong></p>
+                <button>Add to Cart</button>
+            </article>
+
+            <article>
+                <img src="Assets/images/dessert.jpg" alt="dessert" width="220">
+                <h3>Dessert</h3>
+                <p>⭐⭐⭐⭐⭐<small>(178)</small></p>
+                <p><strong>₹169</strong></p>
+                <button>Add to Cart</button>
+            </article>
+
+            <!-- offer section -->
+            <section id="offer">
+                <div class="offer-content">
+                  <h2>Today's special Offer ! </h2>
+                  <p>Get <strong>20% OFF</strong> on all order above <strong>₹499</strong></p>
+                  <p>Use code: <strong>INSTANT20</strong></p>
+                  <a href="./menu.html">Order Now</a>
+                </div>
+
+                <div class="offer-image">
+                    <img src="Assets/images/Pizza.png" width="320"> 
+                </div>
+            </section>
+
+        </div>
+    </section>
+
+     <!-- Footer logo section -->
+    <footer>
+        <section>
+            <img src="Assets/icons/Logo.png" alt="InstantCravings" width="180">
+            <p>
+                Delicious food delivered to your doorstep.
+                Fresh, fast and tasty!
+            </p>
+
+            <a href="#">
+                <img src="Assets/icons/facebookicon.svg" alt="Facebook" width="35" height="35">
+            </a>
+            <a href="#">
+                <img src="Assets/icons/Instagramicon.svg" alt="Instagram" width="35" height="35">
+            </a>
+            <a href="#">
+                <img src="Assets/icons/twittericon.svg" alt="Twitter" width="35" height="35">
+            </a>
+            <a href="#">
+                <img src="Assets/icons/youtubeicon.svg" alt="Youtube" width="35" height="35">
+            </a>
+        </section>
+        <hr>
+
+        <!-- Quick link -->
+        <section>
+            <h3>Quick Links</h3>
+            <ul>
+                <li> <a href="./index.html">Home</a></li>
+                <li> <a href="./menu.html">Menu</a></li>
+                <li> <a href="./about.html">About</a></li>
+                <li> <a href="./contact.html">Contact</a></li>
+                <li> <a href="./cart.html">Cart</a></li>
+            </ul>
+        </section>
+        <hr>
+
+        <!-- Customer service -->
+        <section>
+            <h3>Customer Service</h3>
+            <ul>
+                <li>Track order</li>
+                <li>FAQs</li>
+                <li>Shipping Policy</li>
+                <li>Return Policy</li>
+                <li>Terms and Conditions</li>
+            </ul>
+        </section>
+        <hr>
+
+        <!-- contact information -->
+        <section>
+            <h3>Contact Us</h3>
+            <p>📞 +9198765 43210 </p>
+            <p>✉ support@instantcravings.com</p>
+            <p>📍 123 Food Street , Pune , Maharashtra 411046</p>
+        </section>
+
+        <hr>
+        <!-- Payment Method -->
+        <section>
+            <h3>Payment Methods</h3>
+            <img src="Assets/icons/visaicon.svg" alt="Visa" width="60">
+            <img src="Assets/icons/mastercardicon.svg" alt="Mastercard" width="60">
+            <img src="Assets/icons/QrCodeicon.svg" alt="UPI" width="60">
+            <img src="Assets/icons/paytmIcon.svg" alt="Paytm" width="60">
+        </section>
+
+        <hr>
+        <p>&copy; 2026 InstantCravings. All Rights Reserved</p>
+    </footer>
 </body>
+
 </html>
